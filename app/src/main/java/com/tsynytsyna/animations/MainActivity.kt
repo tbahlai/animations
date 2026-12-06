@@ -7,7 +7,7 @@ import androidx.activity.SystemBarStyle
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.compose.ui.Modifier
-import com.tsynytsyna.animations.thanksgiving.ThanksgivingDemo
+import com.tsynytsyna.animations.st_nicholas.StNicholasDemo
 import com.tsynytsyna.animations.ui.theme.AnimationsTheme
 
 class MainActivity : ComponentActivity() {
@@ -19,7 +19,7 @@ class MainActivity : ComponentActivity() {
         )
         setContent {
             AnimationsTheme {
-                ThanksgivingDemo(Modifier)
+                StNicholasDemo(Modifier)
             }
         }
     }
