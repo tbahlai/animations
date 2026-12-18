@@ -89,7 +89,7 @@ if (frost.clearness > 0.6f) { /* most of it has been wiped */ }
 |---------------|-------------|----------------------------------------------------------------|
 | `state`       | remembered  | Read how clear the glass is, or `reset()` it                   |
 | `brushRadius` | `30.dp`     | Size of the wiping finger                                      |
-| `regrowth`    | `0.08f`     | How fast frost grows back, in cells per second; the demo uses `0.18f` (`FROST_REGROWTH`) |
+| `regrowth`    | `0.08f`     | How fast frost grows back, in cells per second; the demo uses `1.2f` (`FROST_REGROWTH`) |
 | `tint`        | `FrostTint` | Colour of the frost; its alpha is how much shows through       |
 
 **`FrostState`**
